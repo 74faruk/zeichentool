@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zeichentool</title>
+<meta name="description" content="Freihändig zeichnen im Browser, mit Farben, Strichstärke und PNG-Export.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎨</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>🎨 Zeichentool</h1>
+      <p class="subtitle">Frei zeichnen mit Maus, Trackpad oder Finger.</p>
+    </header>
+
+    <section class="toolbar">
+      <div class="colors" id="colors">
+        <button class="color-swatch active" style="background:#1c1c1c" data-color="#1c1c1c"></button>
+        <button class="color-swatch" style="background:#ef4444" data-color="#ef4444"></button>
+        <button class="color-swatch" style="background:#f59e0b" data-color="#f59e0b"></button>
+        <button class="color-swatch" style="background:#22c55e" data-color="#22c55e"></button>
+        <button class="color-swatch" style="background:#3b82f6" data-color="#3b82f6"></button>
+        <button class="color-swatch" style="background:#a855f7" data-color="#a855f7"></button>
+        <input type="color" id="customColor" value="#1c1c1c" title="Eigene Farbe">
+      </div>
+
+      <label class="size-label">
+        Größe <span id="sizeValue">4</span>
+        <input type="range" id="sizeSlider" min="1" max="40" value="4">
+      </label>
+
+      <button class="tool-btn" id="eraserBtn" title="Radiergummi">🧹</button>
+    </section>
+
+    <div class="canvas-wrap">
+      <canvas id="canvas"></canvas>
+    </div>
+
+    <section class="actions">
+      <button class="btn-secondary" id="clearBtn">Alles löschen</button>
+      <button class="btn-primary" id="downloadBtn">Als PNG speichern</button>
+    </section>
+
+    <footer class="app-footer">
+      <a href="https://74faruk.github.io" target="_blank" rel="noopener">← Zurück zum Portfolio</a>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
